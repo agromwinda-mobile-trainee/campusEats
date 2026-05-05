@@ -1,0 +1,6 @@
+# Copier vers local.properties :
+#   cp local.properties.example local.properties
+# Puis remplacer par le chemin réel du SDK (Android Studio → SDK Manager → Android SDK Location).
+# macOS par défaut : ~/Library/Android/sdk
+# Windows exemple : C\:\\Users\\Vous\\AppData\\Local\\Android\\Sdk
+sdk.dir=/chemin/vers/Android/sdk
